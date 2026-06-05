@@ -1,0 +1,33 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Xcode
+*.xcuserstate
+*.xcworkspace
+!*.xcworkspace/contents.xcworkspacedata
+DerivedData/
+!DerivedData/.keep
+
+# Build artifacts
+*.app
+*.dSYM/
+*.ipa
+*.xcarchive
+
+# Release files
+*.dmg
+
+# Swift Package Manager
+Packages/
+*.xcuserstate
+
+# Temporary files
+*.swp
+*.swo
+*~
+
+# IDE
+.vscode/
+.idea/
